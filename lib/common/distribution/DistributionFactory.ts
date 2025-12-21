@@ -1,4 +1,4 @@
-import { Distribution, Server, Module, Type, Required as HeliosRequired, JavaVersionProps, JavaPlatformOptions, Platform, JdkDistribution } from 'helios-distribution-types'
+import { Distribution, Server, Module, Type, Required as HeliosRequired, JavaVersionProps, JavaPlatformOptions, Platform, JdkDistribution } from '@gotiger/helios-distribution-types'
 import { MavenComponents, MavenUtil } from '../util/MavenUtil'
 import { join } from 'path'
 import { LoggerUtil } from '../../util/LoggerUtil'
@@ -236,6 +236,7 @@ export class HeliosModule {
             case Type.Forge:
             case Type.ForgeHosted:
             case Type.Fabric:
+            case Type.NeoForge:
             case Type.LiteLoader:
                 return join(commonDir, 'libraries', relativePath)
             case Type.ForgeMod:
