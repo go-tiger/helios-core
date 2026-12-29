@@ -1,6 +1,6 @@
 {
   "name": "@gotiger/helios-core",
-  "version": "1.0.2",
+  "version": "1.1.0",
   "description": "A library containing core mechanisms for Helios Launcher",
   "main": "dist/index.js",
   "scripts": {
@@ -73,7 +73,7 @@
     "chai-as-promised": "^7.1.1",
     "cross-env": "^10.1.0",
     "eslint": "^9.39.2",
-    "@gotiger/helios-distribution-types": "^1.0.0",
+    "@gotiger/helios-distribution-types": "^1.1.0",
     "mocha": "^10.8.2",
     "nock": "^14.0.10",
     "rimraf": "^6.1.2",

@@ -240,6 +240,7 @@ export class HeliosModule {
             case Type.LiteLoader:
                 return join(commonDir, 'libraries', relativePath)
             case Type.ForgeMod:
+            case Type.NeoForgeMod:
             case Type.LiteMod:
                 // TODO Move to /mods/forge eventually..
                 return join(commonDir, 'modstore', relativePath)
